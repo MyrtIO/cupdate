@@ -1,6 +1,6 @@
 #include "cupdate.h"
 
-#if !defined(ARDUINO_ARCH_ESP32)
+#if !defined(ARDUINO_ARCH_ESP32) && !defined(ARDUINO_ARCH_RP2040)
 
 static const char *unsupported_error = "unsupported platform";
 
